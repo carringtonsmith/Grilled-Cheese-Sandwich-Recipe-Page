@@ -1,0 +1,40 @@
+title{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif 
+    
+}
+h2{
+    color: #ba8500;
+font-size: medium ;
+}
+h3{
+   color: #ba8500;
+   font-size: medium;
+}
+
+p{
+    text-align: left;
+    color: black;
+    font-size: small;
+}
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: 'Outfit', Arial, Helvetica, sans-serif;
+   
+    padding-bottom: 50vh;
+}
+
+img{
+    max-width: 500px;
+    height: 300px;
+    
+}
